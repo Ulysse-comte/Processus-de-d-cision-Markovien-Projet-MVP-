@@ -1,0 +1,7 @@
+Statesnoreward S0:0, S1:0, S2:0, S3:0, S4:0;
+Actions a,b,c;
+S0[a] -> 5:S1 + 5:S2;
+S0[b] -> 1:S2
+S1[a] -> 5: S1 + 5:S3;
+S1[c] -> 5:S4+5:S2;
+S2[b] -> 5:S0 + 5:S1;

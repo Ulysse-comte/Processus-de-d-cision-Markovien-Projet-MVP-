@@ -1,0 +1,20 @@
+Statesnoreward Debut, C4_10, C5_9, C6_8, P4_10, P5_9, P6_8, Gagne, Perdu;
+Actions continuer, piece;
+
+Debut -> 6:C4_10 + 8:C5_9 + 10:C6_8 + 8:Gagne + 4:Perdu;
+
+C4_10[continuer] -> 1:P4_10;
+C4_10[piece] -> 1:P4_10 + 1:Debut;
+C5_9[continuer] -> 1:P5_9;
+C5_9[piece] -> 1:P5_9 + 1:Debut;
+C6_8[continuer] -> 1:P6_8;
+C6_8[piece] -> 1:P6_8 + 1:Debut;
+
+
+P4_10 -> 3:Gagne + 6:Perdu + 27:P4_10;
+P5_9 -> 4:Gagne + 6:Perdu + 26:P5_9;
+P6_8 -> 5:Gagne + 6:Perdu + 25:P6_8;
+
+
+Gagne -> 1:Gagne;
+Perdu -> 1:Perdu;
